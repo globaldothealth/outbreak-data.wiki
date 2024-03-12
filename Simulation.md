@@ -3,7 +3,7 @@
 ## Contents
 
 Link(s) to data.
-Link to data dictionary.
+The data dictionary lives [here](https://github.com/globaldothealth/outbreak-data/blob/main/simulation/data_dictionary.yaml).
 
 ## Changelog
 
