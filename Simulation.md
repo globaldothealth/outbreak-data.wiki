@@ -2,9 +2,9 @@
 
 ## Contents
 
-Link(s) to data.
+Users can access line list case data [here](https://sim-dev-data.covid-19.global.health/).
 
-The data dictionary lives [here](https://github.com/globaldothealth/outbreak-data/blob/main/simulation/data_dictionary.yaml).
+Users can access the data dictionary [here](https://github.com/globaldothealth/outbreak-data/blob/main/simulation/data_dictionary.yaml).
 
 ## Changelog
 
