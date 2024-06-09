@@ -13,7 +13,7 @@ Tracking for the ongoing avian flu animal to human transmission events started 2
 
 ## Outbreak Identifier
 
-A line list outbreak identifier is of the following form: GHL<YYYY>.D11.<ICD-11 code>, comprising
+A line list outbreak identifier is of the following form: GHLYYYY.D11.CODE, comprising
 of these parts:
 
 - GHL: indicating this is a Global.health line list
