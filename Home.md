@@ -1,9 +1,27 @@
 Welcome to the outbreak-data wiki!
 
+Contains information on outbreaks that Global.health has tracked or is tracking.
 
-Table 1. Frequently checked source reporting by country
+An ongoing outbreak has two statuses: INTERNAL or PUBLIC to indicate dissemination status.
 
-Country | Source | Frequency | Comment
--- | -- | -- | --
-United Kingdom | [UKHSA](https://www.gov.uk/government/news/monkeypox-cases-confirmed-in-england-latest-updates) | Daily | Latest updates, Blog Format
+## Currently active
+
+[GHL2024.D11.1E31](https://github.com/globaldothealth/outbreak-data/wiki/GHL2024.D11.1E31-Influenza-A-(H5)) **Influenza A (H5)** INTERNAL  
+Tracking for the ongoing avian flu animal to human transmission events started 2024-06-01.
+
+## Past outbreaks
+
+## Outbreak Identifier
+
+A line list outbreak identifier is of the following form: GHL<YYYY>.D11.<ICD-11 code>, comprising
+of these parts:
+
+- GHL: indicating this is a Global.health line list
+- YYYY: Year the outbreak began
+- D11: indicating that we are using ICD-11 codes for the rest of the identifier
+- ICD-11 code: Four letter alphanumeric code representing the pathogen. See https://icd.who.int for a full list
+
+Ordinarily there have not been multiple outbreaks that Global.health has had
+to track for the same pathogen in a year. In the event this happens, an additional
+numbered suffix `.N` can be used to indicate the ordering.
 
