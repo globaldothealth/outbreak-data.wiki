@@ -10,7 +10,7 @@ An ongoing outbreak has two statuses: INTERNAL or PUBLIC to indicate disseminati
 Tracking for the ongoing avian flu animal to human transmission events started 2024-06-01.
 
 [GHL2024.D11.1E71](https://github.com/globaldothealth/outbreak-data/wiki/GHL2024.D11.1E71) **Mpox** INTERNAL  
-Tracking for the ongoing Mpox started ???.
+Tracking for the ongoing Mpox outbreak in Africa. Global.health dataset starts 2024-01-01.
 
 ## Past outbreaks
 
@@ -28,3 +28,16 @@ Ordinarily there have not been multiple outbreaks that Global.health has had
 to track for the same pathogen in a year. In the event this happens, an additional
 numbered suffix `.N` can be used to indicate the ordering.
 
+## Data Curation
+
+This section is an overview of the data curation process. 
+
+Line-lists are built using a collection of publicly available digital media sources and are a mix of official (government) and unofficial information from global / regional / national / local levels. The original source(s) of information is provided for each line-list ID in our database. Metadata are added at any time, as information becomes available and our time and resources permit. After making changes, the case will be recorded as modified with the date. Multiple curators look at each datapoint and any discrepancies are resolved in conversations between them. We remain limited by inconsistent, aggregated, or missing case information; change in reporting format; data reconciliation; reporting delays; and change in case definitions, among other reasons. Assumptions are made that may compromise the accuracy of the data. Outbreak-specific limitations and assumptions are discussed on outbreak pages. 
+
+Data are hand-curated. The process and methods to create, organize, and maintain data have been applied with consistency; however, we are humans and mistakes happen. We welcome your contributions and feedback. Get involved!
+
+## License and Attribution
+
+This repository and data exports are published under the CC BY 4.0 license.
+
+Please cite as: "Global.health Mpox (accessed on YYYY-MM-DD)"
