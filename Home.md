@@ -7,12 +7,12 @@ An ongoing outbreak has two statuses: INTERNAL or PUBLIC to indicate disseminati
 ## Currently active
 
 [GHL2024.D11.1E31](https://github.com/globaldothealth/outbreak-data/wiki/GHL2024.D11.1E31) **Influenza A** INTERNAL  
-Tracking for the ongoing avian flu animal to human transmission events started 2024-06-01, ended Data as of 2024-12-08.
+Tracking for the ongoing avian flu animal to human transmission events started 2024-06-01.
 
 ## Past outbreaks
 
 [GHL2024.D11.1E71](https://github.com/globaldothealth/outbreak-data/wiki/GHL2024.D11.1E71) **Mpox** PUBLIC  
-Tracking for the ongoing Mpox outbreak in Africa. Global.health dataset starts 2024-01-01.
+Tracking for the ongoing Mpox outbreak in Africa. Global.health dataset starts 2024-01-01, ended: Data aligns with WHO Mpox dashboard as of 2024-12-08. 
 
 ## Outbreak Identifier
 
