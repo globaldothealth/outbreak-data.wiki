@@ -4,11 +4,15 @@ Contains information on outbreaks that Global.health has tracked or is tracking.
 
 An ongoing outbreak has two statuses: INTERNAL or PUBLIC to indicate dissemination status.
 
+## Outbreaks
+
+Explore data and resources from the Global.health team to support outbreak response. [Outbreaks page](https://global.health/outbreaks/)
+
+
 ## Currently active
 
 [GHL2026.D11.1D62](https://github.com/globaldothealth/outbreak-data/wiki/GHL2026.D11.1D62) **Hantavirus** PUBLIC  
 Tracking for the hantavirus outbreak started 2026-05-07.
-
 
 ## Past outbreaks
 
@@ -44,4 +48,4 @@ Data are hand-curated. The process and methods to create, organize, and maintain
 
 This repository and data exports are published under the CC BY 4.0 license.
 
-Please cite as: "Global.health [Outbreak data] (accessed on YYYY-MM-DD)"
+Please cite as: "Global.health [Outbreak] [identifier] (accessed on YYYY-MM-DD)"
