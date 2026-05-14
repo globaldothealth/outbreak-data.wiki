@@ -6,10 +6,14 @@ An ongoing outbreak has two statuses: INTERNAL or PUBLIC to indicate disseminati
 
 ## Currently active
 
-[GHL2024.D11.1E31](https://github.com/globaldothealth/outbreak-data/wiki/GHL2024.D11.1E31) **Influenza A** PUBLIC  
-Tracking for the ongoing avian flu animal to human transmission events started 2024-06-01.
+[GHL2026.D11.1D62](https://github.com/globaldothealth/outbreak-data/wiki/GHL2026.D11.1D62) **Hantavirus** PUBLIC  
+Tracking for the hantavirus outbreak started 2024-05-07.
+
 
 ## Past outbreaks
+
+[GHL2024.D11.1E31](https://github.com/globaldothealth/outbreak-data/wiki/GHL2024.D11.1E31) **Influenza A** PUBLIC  
+Tracking for the avian flu animal to human transmission events started 2024-06-01 and ended on 2025-07-07.
 
 [GHL2024.D11.1E71](https://github.com/globaldothealth/outbreak-data/wiki/GHL2024.D11.1E71) **Mpox** PUBLIC  
 Tracking for the ongoing Mpox outbreak in Africa. Global.health dataset starts 2024-01-01, ended: Data aligns with WHO Mpox dashboard as of 2024-12-08. 
@@ -40,4 +44,4 @@ Data are hand-curated. The process and methods to create, organize, and maintain
 
 This repository and data exports are published under the CC BY 4.0 license.
 
-Please cite as: "Global.health Mpox (accessed on YYYY-MM-DD)"
+Please cite as: "Global.health [Outbreak data] (accessed on YYYY-MM-DD)"
