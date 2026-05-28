@@ -12,7 +12,7 @@ Explore data and resources from the Global.health team to support outbreak respo
 ## Currently active
 
 [GHL2026.D11.1D62](https://github.com/globaldothealth/outbreak-data/wiki/GHL2026.D11.1D62) **Hantavirus** PUBLIC  
-Tracking for the hantavirus outbreak started 2026-05-07.
+Tracking for the MV Hondius 2026 hantavirus outbreak started 2026-05-07.
 
 [GHL2026.D11.1D60.00](https://github.com/globaldothealth/outbreak-data/wiki/GHL2026.D11.1D60.00) **Ebola BVD** PUBLIC  
 Tracking for the Ebola BVD 2026 outbreak started 2026-05-20.
