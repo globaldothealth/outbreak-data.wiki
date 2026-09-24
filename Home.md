@@ -11,14 +11,14 @@ Explore data and resources from the Global.health team to support outbreak respo
 
 ## Currently active
 
-[GHL2026.D11.1D62](https://github.com/globaldothealth/outbreak-data/wiki/GHL2026.D11.1D62) **Hantavirus** PUBLIC  
-Tracking for the MV Hondius 2026 hantavirus outbreak started 2026-05-07.
-
 [GHL2026.D11.1D60.00](https://github.com/globaldothealth/outbreak-data/wiki/GHL2026.D11.1D60.00) **Ebola BVD** PUBLIC  
 Tracking for the Ebola BVD 2026 outbreak started 2026-05-20.
 
 
 ## Past outbreaks
+
+[GHL2026.D11.1D62](https://github.com/globaldothealth/outbreak-data/wiki/GHL2026.D11.1D62) **Hantavirus** PUBLIC  
+Tracking for the MV Hondius 2026 hantavirus outbreak started 2026-05-07 and ended on 2026-09-15.
 
 [GHL2024.D11.1E31](https://github.com/globaldothealth/outbreak-data/wiki/GHL2024.D11.1E31) **Influenza A** PUBLIC  
 Tracking for the avian flu animal to human transmission events started 2024-06-01 and ended on 2025-07-07.
